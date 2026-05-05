@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foodie AM Workspace</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">FOODIE <span>AM</span></div>
+      <nav>
+        <button class="nav-item active" data-tab="dashboard">Dashboard</button>
+        <button class="nav-item" data-tab="accounts">My Accounts</button>
+        <button class="nav-item" data-tab="inbound">Inbound Queue <b>7</b></button>
+        <button class="nav-item" data-tab="campaigns">Campaigns</button>
+        <button class="nav-item pulse" data-tab="pulse">Relationship Pulse <b>3</b></button>
+        <button class="nav-item" data-tab="pulseboard">PulseBoard</button>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <section id="dashboard" class="tab-page active"></section>
+      <section id="accounts" class="tab-page"></section>
+      <section id="inbound" class="tab-page"></section>
+      <section id="campaigns" class="tab-page"></section>
+      <section id="pulse" class="tab-page"></section>
+      <section id="pulseboard" class="tab-page"></section>
+    </main>
+  </div>
+
+  <div id="toast" class="toast">Draft sent. Feedback captured.</div>
+
+  <div id="guideOverlay" class="guide-overlay">
+    <div class="guide-backdrop"></div>
+    <div id="guideSpotlight" class="guide-spotlight"></div>
+    <div id="guideCard" class="guide-card">
+      <div class="guide-step" id="guideStep">1 of 6</div>
+      <h2 id="guideTitle">Relationship Pulse</h2>
+      <p id="guideText">Start here. This is the main Part 2 experience: a daily queue of accounts ranked by relationship temperature.</p>
+      <div class="guide-actions">
+        <button id="guideSkip" class="guide-link">Skip tour</button>
+        <button id="guideNext" class="btn">Next</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
