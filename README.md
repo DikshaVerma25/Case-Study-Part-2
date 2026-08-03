@@ -1,4 +1,4 @@
-# Foodie AM Workspace — Simple HTML Mockup
+# Foodie AM Workspace  Simple HTML Mockup
 
 This is a no-install interactive mockup for the InstaLily / Foodie & Co. case study.
 
